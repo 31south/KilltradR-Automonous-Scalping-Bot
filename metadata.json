@@ -1,0 +1,6 @@
+{
+  "name": "KilltradR: Autonomous Scalping Bot",
+  "description": "An autonomous market-making scalping bot for BloFin futures, powered by Gemini AI and real-time market data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

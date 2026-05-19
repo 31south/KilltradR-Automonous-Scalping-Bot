@@ -1,0 +1,40 @@
+{
+  "name": "angular-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "ng serve",
+    "build": "ng build --ssr",
+    "start": "node dist/server/main.server.mjs",
+    "preview": "ng serve --configuration=production"
+  },
+  "dependencies": {
+    "@angular/build": "^20.1.0",
+    "@angular/cdk": "^21.2.11",
+    "@angular/cli": "^20.1.0",
+    "@angular/common": "^20.1.0",
+    "@angular/compiler": "^20.1.0",
+    "@angular/compiler-cli": "^20.1.0",
+    "@angular/core": "^20.1.0",
+    "@angular/material": "^21.2.11",
+    "@angular/platform-browser": "^20.1.0",
+    "@angular/platform-server": "^20.3.21",
+    "@angular/ssr": "^20.3.26",
+    "@google/genai": "^1.13.0",
+    "@google/generative-ai": "^0.24.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "axios": "^1.16.1",
+    "cors": "^2.8.6",
+    "date-fns": "^4.2.1",
+    "express": "^5.2.1",
+    "rxjs": "^7.8.2",
+    "tailwindcss": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
